@@ -1,0 +1,7 @@
+* text=auto
+*.bin binary
+*.stl binary
+*.3mf binary
+*.step binary
+*.jpg binary
+*.png binary
