@@ -141,6 +141,12 @@ void setup() {
     cfg.setWhichAxes(true, true, false, false, false, false, false, false);
     cfg.setAxesMin(AXIS_MIN);
     cfg.setAxesMax(AXIS_MAX);
+    // Don't send Windows an identity key (IRK) when pairing. NimBLE gives every board the same
+    // one, and Windows refuses a second controller whose key it already has. The key is only for
+    // boards that change their address, and this one doesn't. init() resets this setting, so it
+    // runs here first; begin() then leaves it alone.
+    NimBLEDevice::init("Pong-Paddles-P12");
+    NimBLEDevice::setSecurityInitKey(BLE_SM_PAIR_KEY_DIST_ENC);
     bleGamepad.begin(&cfg);
 
     if (DEBUG_SERIAL) {

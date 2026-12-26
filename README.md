@@ -25,6 +25,23 @@ paddle and ball games for up to four players.
 They don't depend on each other. Pick one, open its folder, and everything you need is there. Build
 both and four people can play.
 
+## What can you play with them?
+
+- **[Pong Party Pack](https://hooovahh.itch.io/pong-party-pack)** (both controllers). The free game
+  they were made for. Build both and four people get a knob each.
+- **Atari 2600 emulators** (paddles). In [Stella](https://stella-emu.github.io/), map each knob to a
+  paddle in the input settings and play Breakout, Kaboom! or Warlords with the real thing in your
+  hand.
+- **Arcade paddle games in [MAME](https://www.mamedev.org/)** (paddles). Games whose knob stopped at
+  each end, such as Super Breakout and Warlords. Assign the knob as the game's analog paddle control.
+- **Arcade spinner games in MAME** (spinners, **with a firmware change**). Tempest and Arkanoid are
+  natural fits for a knob that never stops, but MAME expects a spinner to move like a mouse. This
+  firmware reports the knob's angle as a joystick axis, which MAME reads as a speed, so the game
+  keeps turning when you stop. To use them there, change the firmware to send mouse movement.
+
+Only Pong Party Pack has been tested so far. The emulator notes come from how Stella and MAME read
+their controls, so if you try one, let me know how it goes.
+
 ## Tested with
 
 Windows 10, and 30-pin ESP32 DevKit boards (ESP-WROOM-32). Other systems that support Bluetooth LE
